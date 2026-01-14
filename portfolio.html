@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #ede0d4, #ddb892);
+            font-family: 'Poppins', sans-serif;
+            color: #4a3428;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            animation: slideUp 1.5s ease;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #7f5539;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            margin-top: 10px;
+            color: #5a3e2b;
+        }
+
+        /* Profile Photo */
+        .profile-pic {
+            margin-top: 25px;
+        }
+
+        .profile-pic img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #b08968;
+            box-shadow: 0 10px 25px rgba(90, 62, 43, 0.3);
+            transition: transform 0.4s ease;
+        }
+
+        .profile-pic img:hover {
+            transform: scale(1.05);
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+        }
+
+        .section {
+            background: #fff7f0;
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(90, 62, 43, 0.2);
+            animation: slideUp 1.3s ease;
+        }
+
+        .section h2 {
+            font-family: 'Playfair Display', serif;
+            color: #9c6644;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            line-height: 1.8;
+        }
+
+        /* Skills */
+        .skills span {
+            display: inline-block;
+            background: #b08968;
+            color: #fff;
+            padding: 8px 15px;
+            margin: 8px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .skills span:hover {
+            background: #7f5539;
+            transform: translateY(-3px);
+        }
+
+        /* Projects */
+        .projects .card {
+            background: #ede0d4;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .projects .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(90, 62, 43, 0.3);
+        }
+
+        .projects h3 {
+            color: #7f5539;
+        }
+
+        /* Links */
+        a {
+            color: #7f5539;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #5a3e2b;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hi, I'm Shrabanee 🤎</h1>
+        <p>Full-stack Developer | Java Enthusiast</p>
+
+        <div class="profile-pic">
+            <img src="WhatsApp Image 2026-01-14 at 22.53.44.jpeg" alt="My Photo">
+        </div>
+    </header>
+
+    <div class="container">
+
+        <div class="section about">
+            <h2>About Me</h2>
+            <p>
+                I'm a passionate developer who loves creating aesthetic and user-friendly web
+                experiences. I enjoy working with HTML, CSS, Java, and learning new technologies
+                every day.
+            </p>
+        </div>
+
+        <div class="section skills">
+            <h2>Skills</h2>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>SQL</span>
+            <span>Angular</span>
+        </div>
+
+        <div class="section projects">
+            <h2>Projects</h2>
+
+            <div class="card">
+                <h3>Hotel Management System</h3>
+                <p>Full-stack project using Spring Boot, SQL, and Angular.</p>
+            </div>
+
+            <div class="card">
+                <h3>Online Bookstore</h3>
+                <p>Java-based application with database integration.</p>
+            </div>
+        </div>
+
+        <div class="section contact">
+            <h2>9827454366</h2>
+            <p>Email: <a href="#">shrabaneeroutray@gmail.com</a></p>
+            <p>GitHub: <a href="#">https://github.com/Shrabanee04</a></p>
+            <p>LinkedIn: <a href="#">https://www.linkedin.com/in/shrabaneeroutray?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app</a></p>
+        </div>
+
+    </div>
+
+    <footer>
+        Thank You!
+    </footer>
+
+</body>
+</html>
